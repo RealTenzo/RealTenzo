@@ -155,22 +155,6 @@
 <br>
 <br>
 
-<!-- GitHub Analytics -->
-<h2 align="center">📊 GitHub Stats</h2>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RealTenzo&show_icons=true&theme=radical&border_radius=10&count_private=true&hide_border=true" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RealTenzo&layout=compact&theme=radical&border_radius=10&hide_border=true&hide=html,css" width="49%" />
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=RealTenzo&theme=radical&border_radius=10&hide_border=true" width="98%" />
-</div>
-
-<br>
-<br>
 
 <!-- Connect Section -->
 <h2 align="center">📬 Connect With Me</h2>
