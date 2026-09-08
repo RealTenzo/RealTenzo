@@ -1,17 +1,14 @@
-<!-- Hero Anime Banner -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/mfauzirh/mfauzirh/main/assets/images/herobanner.gif" width="100%" style="border-radius: 10px;" />
 </div>
 
 <br>
 
-<!-- Dynamic Typing Header -->
 <div align="center">
   <a href="https://github.com/RealTenzo">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=BD93F9&center=true&vCenter=true&width=800&height=70&lines=Welcome+to+my+profile!+%E2%9C%A8;I'm+Tenzo+Aoki+%F0%9F%91%8B;C%2B%2B+%7C+Syscalls+%7C+Low-Level+%7C+Full-Stack;Learn+the+craft+first%2C+AI+is+just+a+sidekick!" alt="Typing SVG" />
   </a>
 </div>
-
 
 <p align="center">
   <a href="https://github.com/RealTenzo">
@@ -30,7 +27,6 @@
 
 <br>
 
-<!-- About Me Side-by-Side Anime Layout -->
 <table border="0" width="100%">
   <tr>
     <td width="230px" align="center" valign="top">
@@ -38,19 +34,17 @@
     </td>
     <td valign="top">
       <p align="left">
-        &nbsp;&#10022; <b>Tenzo Aoki</b> is my name (handle <b>RealTenzo</b> online).
+        &nbsp;&#10022; <b>Tenzo Aoki</b> (online handle: <b>RealTenzo</b>).
         <br><br>
-        &nbsp;&#10022; <b>17yo developer</b> from Bangladesh 🇧🇩 with a deep passion for low-level systems and reverse engineering.
+        &nbsp;&#10022; <b>17yo developer</b> from Bangladesh 🇧🇩 focused on low-level systems and reverse engineering.
         <br><br>
-        &nbsp;&#10022; Skilled in <b>C++, Win32 API, Direct Syscalls & Memory Hacking</b> — I enjoy crafting native tools, DLL injectors, and compile-time string obfuscators.
+        &nbsp;&#10022; Writing <b>C++, Win32 API, direct syscalls, and memory tooling</b>, from custom injectors to compile-time string obfuscation.
         <br><br>
-        &nbsp;&#10022; Creator of <b><a href="https://github.com/RealTenzo/motioncli">Motion CLI</a></b>, <b><a href="https://github.com/RealTenzo/Tenzo-X-DSI">Tenzo-X-DSI</a></b>, <b><a href="https://github.com/RealTenzo/TenzoRSE">TenzoRSE</a></b>, and <b><a href="https://github.com/RealTenzo/Tenzo-X-Auth">Tenzo-X-Auth</a></b>.
+        &nbsp;&#10022; Built projects like <b><a href="https://github.com/RealTenzo/motioncli">Motion CLI</a></b>, <b><a href="https://github.com/RealTenzo/Tenzo-X-DSI">Tenzo-X-DSI</a></b>, <b><a href="https://github.com/RealTenzo/TenzoRSE">TenzoRSE</a></b>, and <b><a href="https://github.com/RealTenzo/Tenzo-X-Auth">Tenzo-X-Auth</a></b>.
         <br><br>
-        &nbsp;&#10022; Also build <b>Full-Stack Web Apps</b> (React, Next.js, Node.js, Express, PostgreSQL/MongoDB) and Python automation scripts.
+        &nbsp;&#10022; Also handle <b>full-stack web apps</b> (React, Next.js, Node.js, Express, PostgreSQL/MongoDB) alongside Python automation.
         <br><br>
-        &nbsp;&#10022; <b>AI Philosophy:</b> I use AI tools purely as a side assistant for workflow speed — core engineering, low-level logic, and technical mastery always come first.
-        <br><br>
-        &nbsp;&#10022; Anime enthusiast 🌸 | Open for open-source collaborations & dev chats!
+        &nbsp;&#10022; Anime fan 🌸 | Always down to talk systems or collaborate on open-source stuff.
       </p>
     </td>
   </tr>
@@ -58,7 +52,6 @@
 
 <br>
 
-<!-- Tech Stack Section -->
 <h2 align="center">💻 What I Work With</h2>
 
 <div>
@@ -98,7 +91,6 @@
 <br>
 <br>
 
-<!-- Featured Real Projects -->
 <h2 align="center">🚀 Featured Repositories</h2>
 
 <table align="center" width="100%">
@@ -106,7 +98,7 @@
     <td width="50%" valign="top">
       <h3 align="center">🎬 <a href="https://github.com/RealTenzo/motioncli">Motion CLI</a></h3>
       <p align="center">
-        <i>Super-lightweight live wallpaper engine for Windows. Native C++17, DirectX & Media Foundation. Uses ~80MB RAM with 0% CPU churn!</i>
+        <i>Lightweight live wallpaper engine for Windows built with native C++17, DirectX, and Media Foundation. Uses ~80MB RAM with 0% idle CPU.</i>
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/C%2B%2B17-Native-blue?style=flat-square" />
@@ -117,7 +109,7 @@
     <td width="50%" valign="top">
       <h3 align="center">🛡️ <a href="https://github.com/RealTenzo/Tenzo-X-DSI">Tenzo-X-DSI</a></h3>
       <p align="center">
-        <i>Direct Syscall DLL Injector written in C++. Bypasses user-mode API hooks and EDR monitoring using Halo's Gate direct syscalls.</i>
+        <i>Direct Syscall DLL injector written in C++. Avoids user-mode API hooks and EDR monitoring using Halo's Gate.</i>
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/C%2B%2B-Low_Level-purple?style=flat-square" />
@@ -130,7 +122,7 @@
     <td width="50%" valign="top">
       <h3 align="center">🔒 <a href="https://github.com/RealTenzo/TenzoRSE">TenzoRSE</a></h3>
       <p align="center">
-        <i>Header-only C++17 compile-time string obfuscation library. Prevents reverse engineering and string dumping in IDA Pro, Ghidra & x64dbg.</i>
+        <i>Header-only C++17 compile-time string obfuscator that prevents static recovery in IDA Pro, Ghidra, and x64dbg.</i>
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/C%2B%2B17-Header_Only-blue?style=flat-square" />
@@ -141,7 +133,7 @@
     <td width="50%" valign="top">
       <h3 align="center">🔑 <a href="https://github.com/RealTenzo/Tenzo-X-Auth">Tenzo-X-Auth</a></h3>
       <p align="center">
-        <i>High-performance licensing & authentication system. Multi-language support with native SDKs for C++, C#, Python, and JavaScript.</i>
+        <i>Lightweight licensing and auth system featuring multi-language SDK support across C++, C#, Python, and JavaScript.</i>
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/SDKs-C%2B%2B%20%7C%20C%23%20%7C%20Py%20%7C%20JS-teal?style=flat-square" />
@@ -155,8 +147,6 @@
 <br>
 <br>
 
-
-<!-- Connect Section -->
 <h2 align="center">📬 Connect With Me</h2>
 
 <p align="center">
@@ -175,16 +165,13 @@
 <hr>
 <br>
 
-<!-- Goodbye Banner -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/mfauzirh/mfauzirh/main/assets/images/goodbye.gif" width="100%" style="border-radius: 10px;" />
   <br><br>
   <p align="center">
-    <i>"Understand the machine first, then build the future with it."</i> ⚡
+    <i>"Understand the machine first, then build on top of it."</i> ⚡
   </p>
   <p align="center">
-    <b>Thanks for stopping by! Let's build something awesome 👋</b>
+    <b>Thanks for stopping by!</b> 👋
   </p>
 </div>
-
-
